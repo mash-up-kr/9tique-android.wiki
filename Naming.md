@@ -1,4 +1,4 @@
-# 변수
+## 변수
 * 헝가리안 네이밍 사용
    ```java
    Button btnLogin;
@@ -11,14 +11,14 @@
     DBManager sDbManager;
    ```
 
-# Android Widget
+## Android Widget
 * Button -> btn
 * RecyclerView -> rv
 * TextView -> tv
 * ImageView -> iv
 * ImageButton -> ib
 
-# 상수
+## 상수
 * `대문자`, `_`사용
 ```java
 public static final SERVER_URL = “http://naver.com”;
