@@ -1,1 +1,1 @@
-home
+구티크 Android Client 개발 Documents
